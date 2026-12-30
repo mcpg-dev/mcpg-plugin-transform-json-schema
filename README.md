@@ -89,6 +89,8 @@ difference is the single most important thing to get right:
 - **In a pipeline `plugin_transform` step**, an error fails the step. Use this
   wiring when an invalid payload must stop the call.
 
+The failed rule is shown to the caller. Do not put a secret into the schema.
+
 The validator is compiled from the entry's `config:`, which is operator-authored
 and config-origin; request data never supplies the schema. Because the
 `jsonschema` dependency is built with default features off, no HTTP client or TLS
